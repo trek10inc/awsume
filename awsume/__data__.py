@@ -1,4 +1,4 @@
-version = '4.5.6'
+version = '4.5.7'
 
 name = 'awsume'
 author = 'Trek10, Inc'
